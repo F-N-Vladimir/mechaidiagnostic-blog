@@ -1,0 +1,292 @@
+/* Réinitialisation CSS */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+
+html {
+    box-sizing: border-box;
+    font-size: 62.5%; /* 1rem = 10px */
+}
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background-color: #ffffff;
+    color: #2d3748;
+    font-size: 1.6rem;
+    line-height: 1.6;
+}
+
+/* Variables CSS */
+:root {
+    --primary: #10b981;
+    --primary-dark: #0d8c6b;
+    --secondary: #87ceeb;
+    --background: #ffffff;
+    --text: #2d3748;
+    --footer-bg: #2d3748;
+}
+
+/* Header */
+header {
+    background-color: var(--secondary);
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 5rem;
+    margin-right: 1rem;
+}
+
+.logo h1 {
+    font-family: 'Montserrat', Helvetica, sans-serif;
+    font-size: 2.4rem;
+    color: #ffffff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 2rem;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Montserrat', Helvetica, sans-serif;
+    font-size: 1.6rem;
+}
+
+nav ul li a:hover {
+    color: var(--primary);
+}
+
+/* Hero Section */
+#hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), var(--secondary);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 8rem 2rem;
+}
+
+.hero-content h2 {
+    font-family: 'Montserrat', Helvetica, sans-serif;
+    font-size: 3.6rem;
+    color: #ffffff;
+    margin-bottom: 2rem;
+}
+
+.hero-content p {
+    font-size: 1.8rem;
+    margin-bottom: 3rem;
+    color: #ffffff;
+}
+
+/* CTA Button */
+.cta-button {
+    background-color: var(--primary);
+    color: #ffffff;
+    padding: 1.5rem 3rem;
+    text-decoration: none;
+    border-radius: 0.5rem;
+    font-family: 'Montserrat', Helvetica, sans-serif;
+    font-size: 1.8rem;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--primary-dark);
+    transform: scale(1.05);
+}
+
+/* About Section */
+#about {
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+#about h2 {
+    font-family: 'Montserrat', Helvetica, sans-serif;
+    font-size: 2.8rem;
+    margin-bottom: 2rem;
+}
+
+#about p {
+    max-width: 60rem;
+    margin: 0 auto;
+}
+
+/* Style pour l'image dans la section À propos */
+.about-img {
+    max-width: 100%; /* Image responsive */
+    height: auto; /* Maintient les proportions */
+    margin-top: 2rem; /* Espacement supérieur */
+    border-radius: 1rem; /* Coins arrondis */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Ombre légère */
+}
+
+
+/* Features Section */
+#features {
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+#features h2 {
+    font-family: 'Montserrat', Helvetica, sans-serif;
+    font-size: 2.8rem;
+    margin-bottom: 4rem;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 2rem;
+}
+
+.feature {
+    background-color: var(--background);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.feature h3 {
+    font-family: 'Montserrat', Helvetica, sans-serif;
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+/* Style pour l'image dans la section Produit */
+.feature-img {
+    max-width: 100%; /* Image responsive */
+    height: auto; /* Maintient les proportions */
+    margin-top: 2rem; /* Espacement supérieur */
+    border-radius: 1rem; /* Coins arrondis */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Ombre légère */
+}
+
+/* Contact Section */
+#contact {
+    padding: 5rem 2rem;
+    text-align: center;
+    background-color: #f7fafc;
+}
+
+#contact h2 {
+    font-family: 'Montserrat', Helvetica, sans-serif;
+    font-size: 2.8rem;
+    margin-bottom: 2rem;
+}
+
+#contact form {
+    max-width: 60rem;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+#contact label {
+    font-family: 'Montserrat', Helvetica, sans-serif;
+    font-size: 1.6rem;
+    text-align: left;
+}
+
+#contact input,
+#contact textarea {
+    padding: 1rem;
+    border: 1px solid #cbd5e0;
+    border-radius: 0.5rem;
+    font-size: 1.6rem;
+}
+
+#contact textarea {
+    resize: vertical;
+    min-height: 10rem;
+}
+
+#contact button {
+    align-self: center;
+}
+
+/* CTA Section */
+#cta {
+    background-color: var(--secondary);
+    text-align: center;
+    padding: 5rem 2rem;
+}
+
+#cta h2 {
+    font-family: 'Montserrat', Helvetica, sans-serif;
+    font-size: 2.8rem;
+    margin-bottom: 2rem;
+}
+
+/* Footer */
+footer {
+    background-color: var(--footer-bg);
+    color: #ffffff;
+    text-align: center;
+    padding: 2rem;
+}
+
+footer a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--secondary);
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .hero-content h2 {
+        font-size: 2.8rem;
+    }
+
+    .hero-content p {
+        font-size: 1.6rem;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 1rem 0;
+    }
+
+    .logo h1 {
+        font-size: 2rem;
+    }
+}
+
